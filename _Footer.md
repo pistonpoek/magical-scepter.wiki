@@ -1,1 +1,1 @@
-Mod available for download at https://modrinth.com/mod/magical-scepter
+Mod available for download on [Modrinth](https://modrinth.com/mod/magical-scepter)
