@@ -1,5 +1,6 @@
 A new item called the Magical Scepter is added by this mod as an unique weapon. Two spells can be casted with this item using the attack and use action. The attack spell deals [magical damage](https://minecraft.wiki/w/Damage#Magic_damage) on the target faced by the caster. The protect spell applies [resistance](https://minecraft.wiki/w/Resistance) to the caster. Casting a spell costs [experience](https://minecraft.wiki/w/Experience).
-Infused Scepter
+
+<img src="https://github.com/user-attachments/assets/71652995-7ba5-4a4c-88f1-6a1db8000153" alt="Magical Scepter item texture" width="128" height="128"/>
 
 The [Magical Scepter](https://modrinth.com/mod/magical-scepter#magical-scepter) can be infused by taking damage from a monster. Each of the following monsters has a corresponding Infused Scepter that can be used.
 
