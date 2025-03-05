@@ -1,3 +1,3 @@
-Inside the [Old Taiga Cabin][] a chest contains loot with either a **Scepter** or a [Magical Scepter](#magical-scepter). A Scepter can be crafted into a [Magical Scepter](#magical-scepter) using the following recipe.
+Inside the [[Old Taiga Cabin]] a chest contains loot with either a **Scepter** or a [[Magical Scepter]]. A Scepter can be crafted into a [[Magical Scepter]] using the following recipe.
 
 ![Image of the recipe that crafts a Magical Scepter from a Scepter, brown mushroom and lapis lazuli.](https://github.com/user-attachments/assets/289110e0-8e41-4cf7-bef5-f2a16833f175 "Magical Scepter Crafting Recipe")
