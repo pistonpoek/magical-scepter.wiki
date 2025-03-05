@@ -1,4 +1,4 @@
-A new structure is added by this mod called the **Old Taiga Cabin**. The structure generates in [old growth pine][old-growth-pine-taiga] and [old growth spruce][old-growth-spruce-taiga] biomes. Similar to the [swamp hut][swamp-hut] it has an equally sized bounding box in which a [Refractor](#refractor) spawns.
+A new structure is added by this mod called the **Old Taiga Cabin**. The structure generates in [old growth pine][old-growth-pine-taiga] and [old growth spruce][old-growth-spruce-taiga] biomes. Similar to the [swamp hut][swamp-hut] it has an equally sized bounding box in which a [[Refractor]] spawns.
 
 ![Image of the Old Taiga Cabin surrounded by spruce trees and mossy boulders.](https://github.com/user-attachments/assets/9f5a8c6a-1bbc-41e5-aebf-81f4563a341a "Old Taiga Cabin Structure")
 
