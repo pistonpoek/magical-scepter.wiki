@@ -1,0 +1,1 @@
+Mod available for download at https://modrinth.com/mod/magical-scepter
